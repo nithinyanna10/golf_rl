@@ -1,0 +1,12 @@
+sai-rl
+gymnasium
+numpy
+torch
+stable-baselines3
+wandb
+matplotlib
+seaborn
+pandas
+streamlit
+chromadb
+sentence-transformers
